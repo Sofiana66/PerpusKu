@@ -76,10 +76,12 @@
         android:layout_marginTop="12dp" />
 
     <Spinner
-        android:id="@+id/spStatus"
-        android:layout_width="match_parent"
-        android:layout_height="50dp"
-        android:layout_marginTop="12dp" />
+            android:id="@+id/spStatus"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="12dp"/>
+
+
 
 
     <LinearLayout
